@@ -54,6 +54,10 @@
       "linter": "eslint",
       "style": "less",
       "unitTestRunner": "vitest"
+    },
+    "@nx/angular:component": {
+      "style": "less",
+      "skipTests": true
     }
   }
 }

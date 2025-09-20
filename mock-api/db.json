@@ -1,0 +1,32 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "equipment": "gum extruder",
+      "jobDescription": "Check the sensor for no gum is working",
+      "startDate": "2018-04-25",
+      "nextDate": "2018-07-25"
+    },
+    {
+      "id": 2,
+      "equipment": "gum extruder",
+      "jobDescription": "Check the heat exchager temperature, that between 50 and 55 degrees Celsius.",
+      "startDate": "2018-04-26",
+      "nextDate": "2018-07-26"
+    }
+  ],
+  "users": [
+    {
+      "id": "5a4e6973-9e7d-4033-bf5b-e16a7a18d264",
+      "firstName": "foo",
+      "lastName": "bar",
+      "email": "foo.bar@gmail.com",
+      "phoneNumbers": [
+        {
+          "country": "New Zealand",
+          "number": "000 000 000"
+        }
+      ]
+    }
+  ]
+}
